@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "372420446283",
+    "project_id": "androidfirebaseapp-6901c",
+    "storage_bucket": "androidfirebaseapp-6901c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:372420446283:android:be5c4b998039b8da3025ce",
+        "android_client_info": {
+          "package_name": "putraa.jo.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7_xWT9IX-jjoZqhvUyFOkNZLiDjpUYms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
